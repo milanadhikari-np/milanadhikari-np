@@ -117,9 +117,6 @@ Strengthening programming logic and algorithmic thinking.
 
 ---
 
-
-
-
 ## ◈ GitHub Stats
 
 <div align="center">
@@ -128,7 +125,7 @@ Strengthening programming logic and algorithmic thinking.
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=milanadhikari-np&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<img width="95%" src="https://streak-stats.demolab.com/?user=milanadhikari-np&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 <br/><br/>
 
@@ -136,11 +133,37 @@ Strengthening programming logic and algorithmic thinking.
 
 </div>
 
+---
 
-### Build your own path.
+## ◈ Let's Connect
 
-**Code • Create • Innovate**
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301B70,100:00D4FF&height=120&section=footer" width="100%" alt="Footer"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Build+your+own+path.;Code+%E2%80%A2+Create+%E2%80%A2+Innovate;Open+to+collaboration+and+new+ideas." alt="Closing animation"/>
+
+<br/>
+
+<sub>Have an idea, a project, or just want to say hi? My inbox is always open.</sub>
+
+<br/><br/>
+
+<a href="https://github.com/milanadhikari-np?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore_My_Repositories-00D4FF?style=for-the-badge&logo=github&logoColor=black" alt="Explore Repositories"/>
+</a>
+<a href="https://www.linkedin.com/in/milan-adhikari-/">
+  <img src="https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
+</a>
+<a href="mailto:milanadhikari033@gmail.com">
+  <img src="https://img.shields.io/badge/Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Say Hello"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=milanadhikari-np&label=Profile+Views&color=301B70&style=for-the-badge" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/milanadhikari-np?label=Followers&style=for-the-badge&color=090979&logo=github" alt="GitHub followers"/>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301B70,100:00D4FF&height=180&section=footer&text=Thanks%20for%20visiting!&fontSize=28&fontColor=ffffff&fontAlignY=68&animation=twinkling" width="100%" alt="Footer"/>
 
 </div>
