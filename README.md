@@ -117,17 +117,8 @@ Strengthening programming logic and algorithmic thinking.
 
 ---
 
-## ◈ Featured Projects
 
-<div align="center">
 
-<a href="https://github.com/milanadhikari-np/Python-file-Handling-project">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=milanadhikari-np&repo=Python-file-Handling-project&theme=tokyonight&hide_border=true" alt="Python File Handling Project"/>
-</a>
-
-</div>
-
----
 
 ## ◈ GitHub Stats
 
@@ -145,19 +136,6 @@ Strengthening programming logic and algorithmic thinking.
 
 </div>
 
----
-
-## ◈ Contribution Activity
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/00D4FF/milanadhikari-np" width="95%" alt="Contribution chart"/>
-
-</div>
-
----
-
-<div align="center">
 
 ### Build your own path.
 
